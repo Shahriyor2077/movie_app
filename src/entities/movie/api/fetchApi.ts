@@ -4,8 +4,8 @@ import type { IMovieParams } from "../model/types";
 export const fetchMovies = async (params?: IMovieParams) => {
   const response = api.get("discover/movie", {
     params: {
-      without_genres: "18,36,27,10402,10749",
-      with_genres: "16",
+      // without_genres: "18,36,27,10402,10749",
+      // with_genres: "16",
       ...params,
     },
   });
